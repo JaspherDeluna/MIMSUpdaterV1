@@ -1,0 +1,12 @@
+# Credentials / connection strings
+MCMIMS.UDL
+*.udl
+
+# Compiled binaries
+*.exe
+
+# Logs
+*.log
+
+# Upgrade staging folder
+MIMSUpgrade/

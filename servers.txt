@@ -1,0 +1,17 @@
+# MIMS File Distribution — Target Terminal Servers
+# ─────────────────────────────────────────────────
+# Add one server HOSTNAME per line (not IP).
+# Lines starting with # are ignored.
+#
+# The script will copy files from:
+#   D:\MIMS\MIMS\  (on this machine)
+# to:
+#   D:\MIMS\       (on each server below, via \\SERVER\D$\MIMS)
+#
+# This machine's Administrator account must have access to
+# \\SERVER\D$\ on each target server.
+#
+# Example entries:
+# ghmel-ts01
+# ghmel-ts03
+# ghmel-ts04
